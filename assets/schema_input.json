@@ -8,13 +8,19 @@
         "type": "object",
         "properties": {
             "case": {
-                "type": "string",
+                "anyOf": [
+                    { "type": "string" },
+                    { "type": "integer" }
+                ],
                 "meta": ["case"],
                 "pattern": "^\\S+$",
                 "errorMessage": "Case name must be provided and cannot contain spaces"
             },
             "sample": {
-                "type": "string",
+                "anyOf": [
+                    { "type": "string" },
+                    { "type": "integer" }
+                ],
                 "pattern": "^\\S+$",
                 "errorMessage": "Sample name must be provided and cannot contain spaces",
                 "meta": ["id", "sample"]
@@ -137,7 +143,10 @@
                 "default": ""
             },
             "dna_id_mae": {
-                "type": "string",
+                "anyOf": [
+                    { "type": "string" },
+                    { "type": "integer" }
+                ],
                 "meta": ["dna_id"],
                 "default": "NA"
             }

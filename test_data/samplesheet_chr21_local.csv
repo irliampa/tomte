@@ -1,0 +1,4 @@
+case,sample,strandedness,fastq_1,fastq_2,bam_cram,bai_crai,paternal,maternal,sex,dna_vcf,dna_vcf_tbi,dna_id_mae
+finequagga,ACC5963A1,reverse,,,/home/ihelse.net/adm_eirlia/codespace/tomte/test_data/ACC5963A1.bam,/home/ihelse.net/adm_eirlia/codespace/tomte/test_data/ACC5963A1.bam.bai,ACC5963A2,ACC5963A3,M,/home/ihelse.net/adm_eirlia/codespace/tomte/test_data/test_ACC5963A1.vcf.gz,/home/ihelse.net/adm_eirlia/codespace/tomte/test_data/test_ACC5963A1.vcf.gz.tbi,ACC5963A1
+finequagga,ACC5963A2,reverse,/home/ihelse.net/adm_eirlia/codespace/tomte/test_data/ACC5963A1_sub_1.fastq.gz,/home/ihelse.net/adm_eirlia/codespace/tomte/test_data/ACC5963A1_sub_2.fastq.gz,,,0,,M,,,
+finequagga,ACC5963A3,reverse,,,/home/ihelse.net/adm_eirlia/codespace/tomte/test_data/ACC5963A3.cram,/home/ihelse.net/adm_eirlia/codespace/tomte/test_data/ACC5963A3.cram.crai,,0,F,,,
